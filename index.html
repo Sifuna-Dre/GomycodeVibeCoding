@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sifuna Deirdre</title>
+  <meta name="description" content="Sifuna Deirdre — Aspiring Front End Developer" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: hsl(210 33% 98%);
+      color: hsl(215 25% 17%);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 1.5rem;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.5rem;
+      max-width: 32rem;
+      opacity: 0;
+      transform: translateY(20px);
+      filter: blur(4px);
+      animation: entrance 700ms cubic-bezier(0.16,1,0.3,1) forwards;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 8vw, 3.75rem);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.05;
+      background: linear-gradient(120deg, hsl(215 25% 17%) 0%, hsl(213 72% 52%) 40%, hsl(0 0% 85%) 55%, hsl(213 72% 52%) 70%, hsl(215 25% 17%) 100%);
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: chrome-glimmer 4s ease-in-out infinite;
+    }
+
+    p {
+      font-size: clamp(1.05rem, 3vw, 1.25rem);
+      color: hsl(215 14% 52%);
+      text-wrap: balance;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      padding: 0.75rem 2rem;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #fff;
+      background: hsl(213 72% 52%);
+      border: none;
+      border-radius: 9999px;
+      cursor: pointer;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,.1), 0 2px 4px -2px rgba(0,0,0,.1);
+      transition: box-shadow 200ms ease-out, transform 100ms ease-out;
+    }
+    .btn:hover { box-shadow: 0 10px 15px -3px rgba(0,0,0,.1), 0 4px 6px -4px rgba(0,0,0,.1); }
+    .btn:active { transform: scale(0.97); }
+
+    .btn svg { width: 1rem; height: 1rem; }
+
+    @keyframes chrome-glimmer {
+      0%   { background-position: 100% 50%; }
+      50%  { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    @keyframes entrance {
+      to { opacity: 1; transform: translateY(0); filter: blur(0); }
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <div class="hero">
+      <h1>Sifuna Deirdre</h1>
+      <p>Aspiring Front End Developer</p>
+      <button class="btn">
+        View My Projects
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+      </button>
+    </div>
+  </section>
+</body>
+</html>
